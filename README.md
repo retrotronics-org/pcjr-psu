@@ -1,9 +1,9 @@
-# IBM PCjr replacement power supply (JRPSU)
+# IBM PCjr replacement power supply
 
-A self-contained replacement power supply board for the IBM PCjr, designed by
-Alan Hightower / Retrotronics. The design replaces both the original external
-AC transformer and the internal linear-regulator board with a single
-switch-mode supply that plugs into the PCjr's internal power supply slot.
+A self-contained replacement power supply board for the IBM PCjr  The 
+design replaces both the original external AC transformer and the 
+internal linear-regulator board with a single switch-mode supply 
+that plugs into the PCjr's internal power supply slot.
 
 ![Assembled Rev. A PCjr power supply](docs/pcjrpsu.png)
 
@@ -81,9 +81,6 @@ efficiency or standby-power specification.
 | [docs/pcjrpsu.png](docs/pcjrpsu.png) | Original assembled-board photograph |
 | [docs/bom-notes.md](docs/bom-notes.md) | Parts references and discrepancies requiring review |
 
-Open the matching EAGLE schematic and board together. Their device, symbol,
-and footprint definitions are embedded in the design files.
-
 ## Revision A errata
 
 - The historical project documentation reports reversed R5/R6 silkscreen
@@ -97,14 +94,6 @@ and footprint definitions are embedded in the design files.
   design is supplied here.
 - Several parts and ratings differ between the historical parts list and
   the CAD files. See [BOM notes](docs/bom-notes.md).
-
-## Status
-
-Rev. A was fabricated and assembled, and the project page reports operation
-in a PCjr. Only Rev. A design sources are included here; no Rev. B,
-manufacturing outputs, qualified safety enclosure or verified current
-assembly BOM are included. The CAD is preserved as designed, not as a
-validated contemporary manufacturing release.
 
 ## References
 
